@@ -6,6 +6,7 @@ Tasks:
 NJM: 
 set up the storyboard
 
-TODO: 
-work on push notifications for apple (when the time is out)
+M: work on push notifications for apple (when the time is out)
+Cases: Notifications must work when the app is NOT running, when the app is running in the background, AND when the app is running (in-game popups).
+
 take pictures
