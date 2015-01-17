@@ -8,3 +8,4 @@ set up the storyboard
 
 TODO: 
 work on push notifications for apple (when the time is out)
+take pictures
