@@ -11,3 +11,7 @@ Notifications must work when the app is NOT running and when the app is running 
 There won't be timeout popups when the app is in the foreground, as it would likely be annoying and disruptive especially if the user is currently adding a new item. 
 
 take pictures
+
+##GitHub oddities:
+remote: upstream
+local: master
